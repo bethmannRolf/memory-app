@@ -12,6 +12,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
+    "sass": "^1.108.2",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
   }

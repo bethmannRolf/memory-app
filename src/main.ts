@@ -1,1 +1,1 @@
-document.getElementById("h1_memory)")!.innerText ="Ich bin die Quiz App"
+import './styles/style.scss'
