@@ -16,18 +16,15 @@
             <span class="screen-wrapper__heading-div__secondary-heading">Its's play time.</span>
             <span class="screen-wrapper__heading-div__main-heading">Ready to play?</span>
         </div>
-        <button class="play-button">
-            <div>
-                <img src="./" alt="">
-                <span class="">Play</span>
-                <img src="" alt="an arrow">
-            </div>
-
-
-
-
-
-
+        <button onclick="startGame()" class="play-button">
+            <img class="play-button__small-controller" src="./assets/img/playControlerNormal.svg" alt="an arrow">
+            <span class="play-button__start-span">Play</span>
+            <span class="play-button__arrow-wrapper">
+                <img src="./assets/img/playArrowSmall.svg" alt="" class="play-button__arrow-wrapper__arrow-image play-button__arrow-wrapper__arrow-default">
+                <img src="./assets/img/playArrowHover.svg" alt="" class="play-button__arrow-wrapper__arrow-image  play-button__arrow-wrapper__arrow-hover">
+            </span>
+        </button>
+        <img src="./assets/img/controllerMain.svg" class="screen-wrapper__background-controller">
     </div>
 
 

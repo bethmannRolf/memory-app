@@ -8,9 +8,6 @@ body {
 
 
 
-
-
-
 .screen-wrapper {
     background-color: variables.$primary-dark;
     position: relative;
@@ -20,7 +17,9 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 60px;
     z-index: 0;
+
 
 
     &__background-controller {
@@ -28,21 +27,13 @@ body {
         position: absolute;
 
         opacity: 1;
+        top: 546px;
         left: -88px;
         width: 414px;
         height: 301.3px;
         z-index: 10;
         pointer-events: none;
     }
-
-
-    
-
-
-
-
-
-
 
 
     &__heading-div {
@@ -75,7 +66,6 @@ body {
         }
 
 
-
     }
 
 }
@@ -83,6 +73,68 @@ body {
 
 
 
-.play-button{
+
+
+.play-button {
+    $root: &;
+
     background-color: variables.$secondary-yellow;
+    padding: 24px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    cursor: pointer;
+
+    &:hover {
+
+        #{$root}__small-controller {
+            transform: rotate(-26deg);
+            scale: 1.125;
+        }
+
+
+
+        #{$root}__arrow-wrapper__arrow-default {
+            opacity: 0;
+        }
+
+        #{$root}__arrow-wrapper__arrow-hover {
+            opacity: 1;
+        }
+    }
+
+    &__start-span {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0%;
+        line-height: 100%;
+    }
+
+    &__small-controller {
+        width: 44px;
+        height: 32px;
+        transform: rotate(0deg);
+        transition: transform 0.2s ease-out;
+    }
+
+    &__arrow-wrapper {
+        position: relative;
+        display: inline-block;
+        width: 32px;
+        height: 24px;
+        flex-shrink: 0;
+
+        &__arrow-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            transition: opacity 0.2s ease-out;
+        }
+
+        &__arrow-hover {
+            opacity: 0;
+        }
+    }
 }
