@@ -78,6 +78,9 @@ body {
 .play-button {
     $root: &;
 
+    text-decoration: none;
+    color: inherit;
+
     background-color: variables.$secondary-yellow;
     padding: 24px;
     display: flex;
