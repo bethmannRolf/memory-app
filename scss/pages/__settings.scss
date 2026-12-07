@@ -4,13 +4,13 @@
 
 
 
-.page-wrapper{
+.page-wrapper {
 
-display: flex;
-flex-direction: column;
-margin-top: 192px;
-margin-left: 170px;
-margin-right: 170px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 192px;
+    margin-left: 170px;
+    margin-right: 170px;
 
 
 
@@ -18,7 +18,7 @@ margin-right: 170px;
 }
 
 
-.content-container{
+.content-container {
     display: flex;
     justify-content: space-between;
 }
@@ -27,80 +27,101 @@ margin-right: 170px;
 
 
 
-.settings-heading{
+.settings-heading {
 
-font-size: 54px;
-font-weight: 700;
-font-style: bold;
-line-height: 100%;
-letter-spacing: 0%;
-color: variables.$primary-dark;
+    font-size: 54px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: variables.$primary-dark;
 }
 
 
 
-legend{
+legend {
     display: flex;
     align-items: center;
 
-  
+
     gap: 8px;
 }
 
-.input-aria{
+.input-aria {
     display: flex;
     flex-direction: column;
     padding-left: 44px;
     gap: 12px;
 }
 
-.test-theme{
+.test-theme {
 
     width: 460px;
     height: 412px;
     border-radius: 16px;
 }
 
-
-.category-span{
-font-weight: 400;
-font-style: regular;
-font-size: 20px;
-line-height: 100%;
-letter-spacing: 0%;
-
-}
-
-.start-button{
-    $root:&;
+.chosen-category-container {
     display: flex;
+}
 
 
-&:hover{
 
-  #{$root}__play-image{
-
-  }
-
-  #{$root}__start-span{
-
-  }
-
-
+.category-span {
+    font-weight: 400;
+    font-style: regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
 
 }
 
-  
+.start-button {
+    $root: &;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: variables.$secondary-yellow;
+    padding-top: 14px;
+    padding-right: 20px;
+    padding-bottom: 14px;
+    padding-left: 20px;
+transition: transform 0.2s ease-out;
 
 
 
-    &__play-image{
-        width: 20px;
-        height: 16px;
-    
+
+
+
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+          transform: scale(1.25);
+
+        #{$root}__play-image {
+            transform: rotate(-6deg);
+        }
+
+        #{$root}__start-span {}
+
+
+
     }
 
-    __start-span{
+
+
+
+
+    &__play-image {
+        width: 24px;
+        height: 24px;
+        transform: rotate(0deg);
+        transition: transform 0.2s ease-out;
+
+    }
+
+    __start-span {
         font-size: 700;
         font-weight: bold;
         font-style: regular;
