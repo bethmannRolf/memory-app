@@ -16,83 +16,89 @@
             <h1 class="settings-heading">Settings</h1>
         </div>
         <div class="content-container">
-            <div class="content-container__left-side">
+            <div class="content-left-side">
                 <form id="settings-form">
+                    <div class="menu-point">
+                        <legend><img src="./public/assets/img/gameThemeIcon.svg"><span>Game Themes</span></legend>
+                        <div class="input-aria">
+                            <label>
+                                <input type="radio" name="theme" value="code">
+                                Code vibes theme
+                            </label>
 
-                    <legend><img src="./public/assets/img/gameThemeIcon.svg"><span>Game Themes</span></legend>
-                    <div class="input-aria">
-                        <label>
-                            <input type="radio" name="theme" value="code">
-                            Code vibes theme
-                        </label>
+                            <label>
+                                <input type="radio" name="theme" value="gaming">
+                                Gaming theme
+                            </label>
 
-                        <label>
-                            <input type="radio" name="theme" value="gaming">
-                            Gaming theme
-                        </label>
+                            <label>
+                                <input type="radio" name="theme" value="projects">
+                                DA Projects theme
+                            </label>
 
-                        <label>
-                            <input type="radio" name="theme" value="projects">
-                            DA Projects theme
-                        </label>
-
-                        <label>
-                            <input type="radio" name="theme" value="food">
-                            Food theme
-                        </label>
+                            <label>
+                                <input type="radio" name="theme" value="food">
+                                Food theme
+                            </label>
+                        </div>
                     </div>
-                    <legend><img src="/public/assets/img/choosePlayerIcon.svg"> <span>Choose player</span> </legend>
-                    <div class="input-aria">
-                    <label>
-                        <input type="radio" name="player" value="blue">
-                        Blue Player
-                    </label>
-                    <label>
-                        <input type="radio" name="player" value="orange">
-                        Orange Player
-                    </label>
+                    <div class="menu-point">
+                        <legend><img src="/public/assets/img/choosePlayerIcon.svg"> <span>Choose player</span> </legend>
+                        <div class="input-aria">
+                            <label>
+                                <input type="radio" name="player" value="blue">
+                                Blue Player
+                            </label>
+                            <label>
+                                <input type="radio" name="player" value="orange">
+                                Orange Player
+                            </label>
+                        </div>
+                    </div>
+                    <div class="menu-point">
+                        <legend><img src="./public/assets/img/boardSizeIcon.svg"><span>Board size</span></legend>
+                        <div class="input-aria">
+                            <label>
+                                <input type="radio" name="size" value="16">
+                                16 cards
+                            </label>
+                            <label>
+                                <input type="radio" name="size" value="24">
+                                24 cards
+                            </label>
+                            <label>
+                                <input type="radio" name="size" value="36">
+                                36 cards
+                            </label>
+                        </div>
+                    </div>
+
+
+
+
+                </form>
+
             </div>
+            <div class="content-right-side">
 
-            <legend><img src="./public/assets/img/boardSizeIcon.svg"><span>Board size</span></legend>
-            <div class="input-aria">
-            <label>
-                <input type="radio" name="size" value="16">
-                16 cards
-            </label>
-            <label>
-                <input type="radio" name="size" value="24">
-                24 cards
-            </label>
-            <label>
-                <input type="radio" name="size" value="36">
-                36 cards
-            </label>
+                <img class="test-theme" src="./public/assets/img/theme-test-image.svg">
+                <div class="chosen-category-container">
+                    <span class="category-span">Game theme</span>
+                    <span class="category-span">Player</span>
+                    <span class="category-span">Board size</span>
+                    <a class="start-button" href="#"><img class="start-button__play-image"
+                            src="./public/assets/img/playButtonNomal.svg"><span
+                            class="start-button__start-span">Start</span></a>
+
+                </div>
+            </div>
         </div>
 
 
 
 
-        </form>
 
-    </div>
-    <div class="content-container__right-side">
-
-        <img class="test-theme" src="./public/assets/img/theme-test-image.svg">
-        <div class="chosen-category-container">
-            <span class="category-span">Game theme</span>
-            <span class="category-span">Player</span>
-            <span class="category-span">Board size</span>
-            <a class="start-button" href="#"><img class="start-button__play-image" src="./public/assets/img/playButtonNomal.svg"><span class="start-button__start-span">Start</span></a>
-
-        </div>
-    </div>
-    </div>
-
-
-
-
-
-    <script type="module" src="src/main.ts"></script>
+        <script type="module" src="src/main.ts"></script>
 </body>
 
 </html>
