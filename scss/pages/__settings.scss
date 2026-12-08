@@ -26,23 +26,55 @@
 .content-right-side {
     display: flex;
     flex-direction: column;
+
+    align-items: flex-end;
     gap: 54px;
+
 }
 
 
 
 
+
+.heading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;                    
+  margin-bottom: 54px;
+}
 
 .settings-heading {
-
-    font-size: 54px;
-    font-weight: 700;
-    font-style: bold;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: variables.$primary-dark;
-    margin-bottom: 8%;
+  margin: 0;
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 100%;
+  color: variables.$primary-dark;
 }
+
+.heading-deco {
+  display: flex;
+  align-items: center;
+  width: calc(100% + 40px); 
+}
+
+.deco-diamond {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;           
+  fill: variables.$secondary-yellow;
+}
+
+.deco-line {
+  flex-grow: 1;            
+  height: 4px;
+  margin-left: -10px;      
+  background-color: variables.$secondary-yellow;
+  border-radius: 0 2px 2px 0;
+}
+
+
+//////////////////
 
 form {
     display: flex;
@@ -50,10 +82,19 @@ form {
     gap: 54px;
 }
 
-.menu-point{
+.menu-point {
     display: flex;
     flex-direction: column;
     gap: 16px;
+}
+
+.menu-point-span-style {
+    color: variables.$primary-dark;
+    font-weight: 400;
+    font-size: 20px;
+    font-style: regular;
+    letter-spacing: 0%;
+    line-height: 100%;
 }
 
 
@@ -65,6 +106,18 @@ legend {
 
     gap: 8px;
 }
+
+.category-heading {
+    font-weight: 700;
+    font-style: bold;
+    letter-spacing: 0%;
+    line-height: 100%;
+    font-size: 24px;
+    color: variables.$primary-dark;
+
+}
+
+
 
 .input-aria {
     display: flex;
@@ -89,20 +142,46 @@ legend {
     padding-right: 20px;
     padding-bottom: 14px;
     padding-left: 20px;
-    // max-height: 81px;
+    max-height: 81px;
+    overflow: hidden;
 }
 
 
 
 .category-span {
     font-weight: 400;
-    font-style: regular;
+    font-style: normal;
     font-size: 20px;
     line-height: 100%;
     letter-spacing: 0%;
 
 
 }
+
+.middle-container {
+    display: flex;
+    align-items: center;
+
+}
+
+.p-r-l {
+    padding-right: 40px;
+    padding-left: 40px;
+}
+
+
+.yellow-line-substitute {
+    //   display: inline-block;
+    height: 54px;
+    width: 8px;
+    background-color: variables.$secondary-yellow;
+
+
+    transform: rotate(20deg)
+}
+
+
+
 
 .start-button {
     $root: &;
