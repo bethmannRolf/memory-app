@@ -37,44 +37,44 @@
 
 
 .heading-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: fit-content;                    
-  margin-bottom: 54px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    margin-bottom: 54px;
 }
 
 .settings-heading {
-  margin: 0;
-  font-size: 54px;
-  font-weight: 700;
-  line-height: 100%;
-  color: variables.$primary-dark;
+    margin: 0;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 100%;
+    color: variables.$primary-dark;
 }
 
 .heading-deco {
-  display: flex;
-  align-items: center;
-  width: calc(100% + 40px); 
+    display: flex;
+    align-items: center;
+    width: calc(100% + 40px);
 }
 
 .deco-diamond {
-  width: 24px;
-  height: 24px;
-  flex-shrink: 0;           
-  fill: variables.$secondary-yellow;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    fill: variables.$secondary-yellow;
 }
 
 .deco-line {
-  flex-grow: 1;            
-  height: 4px;
-  margin-left: -10px;      
-  background-color: variables.$secondary-yellow;
-  border-radius: 0 2px 2px 0;
+    flex-grow: 1;
+    height: 4px;
+    margin-left: -10px;
+    background-color: variables.$secondary-yellow;
+    border-radius: 0 2px 2px 0;
 }
 
 
-//////////////////
+
 
 form {
     display: flex;
@@ -126,6 +126,18 @@ legend {
     gap: 12px;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
 .test-theme {
 
     width: 460px;
@@ -171,7 +183,7 @@ legend {
 
 
 .yellow-line-substitute {
-    //   display: inline-block;
+   
     height: 54px;
     width: 8px;
     background-color: variables.$secondary-yellow;
@@ -240,3 +252,121 @@ legend {
 
 
 }
+
+
+
+
+
+
+
+
+ .input-aria input[type="radio"] {
+  appearance: none;           
+  -webkit-appearance: none;  
+  margin: 0;
+  
+ 
+  width: 20px;
+  height: 20px;
+  border: 2px solid variables.$primary-dark; 
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+
+ 
+  display: grid;
+  place-content: center;
+
+ 
+  &::before {
+    content: "";
+    width: 6px;            
+    height: 6px;
+    border-radius: 50%;
+    background-color: #000000; 
+    transform: scale(0);     
+    transition: transform 0.15s ease-in-out;
+  }
+
+  
+  &:checked::before {
+    transform: scale(1);     
+  }
+}
+
+
+
+label.text{
+
+}
+
+
+
+.input-aria label {
+  display: flex;
+  align-items: center;
+  gap: 10px;           
+  cursor: pointer;
+
+
+
+
+
+
+  &:has(input:checked) .option-deco {
+ 
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.option-deco {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  pointer-events: none;
+
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  .deco-diamond {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: variables.$secondary-yellow;
+  }
+
+  .deco-line {
+    width: 41px;       
+    height: 3px;
+    margin-right: -8px; 
+    background-color: variables.$secondary-yellow;
+    border-radius: 2px 0 0 2px; 
+  }
+}
+
+
+.label-text {
+  color: variables.$primary-dark;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: 0%;
+  line-height: 100%;
+  margin-right: 10px;
+ 
+}
+
+.input-aria label {
+ 
+  &:has(input:checked) .label-text {
+    font-weight: 700;
+  }
+
+
+  &:has(input:checked) .option-deco {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
