@@ -42,7 +42,7 @@
                             </label>
 
                             <label>
-                                <input type="radio" name="theme" value="gaming">
+                                <input type="radio" name="theme" value="game">
                                 <span class="label-text">Gaming theme</span>
                                 <div class="option-deco" aria-hidden="true">
                                     <svg class="deco-diamond" viewBox="0 0 24 24">
@@ -107,7 +107,7 @@
                         <legend><img src="./public/assets/img/boardSizeIcon.svg"><span>Board size</span></legend>
                         <div class="input-aria">
                             <label>
-                                <input type="radio" name="size" value="16">
+                                <input type="radio" name="size" value="16cards">
 
                                 <span class="label-text">16 cards</span>
                                 <div class="option-deco" aria-hidden="true">
@@ -118,7 +118,7 @@
                                 </div>
                             </label>
                             <label>
-                                <input type="radio" name="size" value="24">
+                                <input type="radio" name="size" value="24cards">
 
                                 <span class="label-text">24 cards</span>
                                 <div class="option-deco" aria-hidden="true">
@@ -129,7 +129,7 @@
                                 </div>
                             </label>
                             <label>
-                                <input type="radio" name="size" value="36">
+                                <input type="radio" name="size" value="36cards">
 
                                 <span class="label-text">36 cards</span>
                                 <div class="option-deco" aria-hidden="true">
@@ -153,18 +153,18 @@
                 <div class="preview-container">
                     <img id="theme-preview-img" src="/public/assets/img/codeVibeThemePreview.svg" alt="Theme Preview">
                 </div>
-               
+
                 <div class="chosen-category-container">
-                    <span class="category-span border-yellow-right">Theme</span>
+                    <span id="theme-span" class="category-span border-yellow-right">Theme</span>
 
                     <div class="middle-container">
                         <div class="yellow-line-substitute"></div>
-                        <span class="category-span p-r-l">Player</span>
+                        <span id="player-span" class="category-span p-r-l">Player</span>
                         <div class="yellow-line-substitute"></div>
                     </div>
-                    <span class="category-span">Board size</span>
-                    <a class="start-button" href="#"><img class="start-button__play-image"
-                            src="./public/assets/img/playButtonNomal.svg" ><span
+                    <span id="board-size-span" class="category-span">Board size</span>
+                    <a id="start-memory-button" class="start-button" href="#"><img class="start-button__play-image"
+                            src="./public/assets/img/playButtonNomal.svg"><span
                             class="start-button__start-span">Start</span></a>
 
                 </div>

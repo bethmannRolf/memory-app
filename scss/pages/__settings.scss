@@ -362,3 +362,9 @@ label.text {}
         transform: translateX(0);
     }
 }
+
+
+.start-button.is-disabled {
+  background-color: rgba(219, 219, 214, 1);
+  pointer-events: none; 
+}
