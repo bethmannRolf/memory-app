@@ -1,8 +1,21 @@
+
 @use '../abstract/variables';
 
 
 
 
 .game-field-wrapper{
+    height: 100dvh;
     background-color: variables.$primary-dark;
+    display: flex;
+    flex-direction: column;
+    padding-top: 41px;
+    padding-left: 112px;
+    padding-right: 112px;
+}
+
+
+header{
+display: flex;
+
 }
